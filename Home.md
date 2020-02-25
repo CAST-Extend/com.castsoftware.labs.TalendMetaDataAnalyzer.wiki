@@ -12,7 +12,7 @@ It manages the following aspects:
 
 
 # In what situation should you install this extension?
-When your  application uses **Talend**, especially  and you want to compute transactions.
+When your  application uses **TalendMetaDataAnalyzer**, especially  and you want to compute transactions.
 
 ## Use cases
 
@@ -61,12 +61,8 @@ the extension will work both at analysis level (during JEE analysis) as well as 
 ## Analysis processing
 
 Analysis will be conducted as follow:       
-* The JEE analyzer will run on the selected source code, and Spring Integration extension will be called to process the annotation.
-  * This task writes in the JEE log file, important to check.          
-* The application level part will run on the selected source code, and it will process the JMS XML configuration file(s).
-  * This task writes in the log file "ApplicationExtensions.castlog" from LISA folder. This log is important to check.   
-     
-
+* The UA analyzer will run on the selected source code, and TalendMetaDataAnalyzer extension will be called to process the Metadata.
+  * 
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
